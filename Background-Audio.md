@@ -1,4 +1,4 @@
-To playback background audio on iOS you need to do two things:
+Follow the steps below to get background audio working on iOS. Note that background audio only works on devices and not the simulator.
 
 * Update your App-Info.plist file to include the audio in the UIBackgroundModes array. This is easy to do in Xcode 5:
   1. Select your project
