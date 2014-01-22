@@ -2,4 +2,6 @@
 
 [[Playing Audio in the background on iOS|Background Audio]]
 
+[[Gapless playback|Gapless Playback]]
+
 [[Migrating from Audjustable|Migrating]]
