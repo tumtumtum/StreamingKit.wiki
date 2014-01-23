@@ -1,4 +1,4 @@
 * All header files now have the _STK_ prefix.
 * All classes and protocols now have the _STK_ prefix.
-* Change your Podfile to reference _StreamingKit_ rather than _Audjustable_.
-* Seeking the currently playing track now clears the upcoming queue.
+* Change your Podfile to reference _StreamingKit_ rather than _Audjustable_
+* Seeking the currently playing track now clears the upcoming queue.
