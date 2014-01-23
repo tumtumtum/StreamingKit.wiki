@@ -4,4 +4,4 @@
 
 [[Gapless playback|Gapless Playback]]
 
-[[Migrating from Audjustable|Migrating]]
+[[Migrating from Audjustable|Migrating from Audjustable]]
