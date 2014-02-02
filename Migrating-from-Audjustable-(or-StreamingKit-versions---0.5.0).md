@@ -1,3 +1,4 @@
+* STKStreamingKit 0.5.0 and above now uses the AudioUnits API rather than the AudioQueue API. This should increase performance, flexibility but has not been fully tested with all audio formats yet.
 * All header files now have the _STK_ prefix.
 * All classes, protocols, enums and enum values now have the _STK_ prefix.
 * All references to HTTP in class and delegate names are now _HTTP_ in all-caps rather than _Http_ to be inline with Apple naming standards.
