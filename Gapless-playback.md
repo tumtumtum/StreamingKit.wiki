@@ -10,3 +10,5 @@ The StreamingKit player is designed to be purely focused on gapless playback and
 
 * Calling STKAudioPlayer:play, STKAudioPlayer:setDataSource, STKAudioPlayer:stop
 * Calling STKAudioPlayer:seekToTime (if the STKAudioPlayerOptionFlushQueueOnSeek option is on)
+
+Because seekToTime may cause any item in the queue that has already been buffered to rebuffer from the disk or network, the didFinishBuffering event may be raised _multiple_ times for a single item.
