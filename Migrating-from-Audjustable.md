@@ -1,5 +1,7 @@
 * All header files now have the _STK_ prefix.
-* All classes and protocols now have the _STK_ prefix.
+* All classes, protocols, enums and enum values now have the _STK_ prefix.
 * All references to HTTP in class and delegate names are now _HTTP_ in all-caps rather than _Http_ to be inline with Apple naming standards.
+* The default DataSource for HTTP is now STKAutoRecoveringHTTPDataSource.
+* The audioPlayer:didEncounterError: event is now called unexpectedError:
+* The audioPlayer:stateChanged: event is now audioPlayer:stateChanged:previousState
 * Change your Podfile to reference _StreamingKit_ rather than _Audjustable_
-* Seeking the currently playing track now clears the upcoming queue so you will need to requeue items (don't use the StreamingKit STKAudioPlayer for playlist management). 
