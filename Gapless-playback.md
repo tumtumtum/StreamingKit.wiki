@@ -8,7 +8,7 @@ The `audioPlayer:audioPlayer:didFinishBufferingSourceWithQueueItemId:` delegate 
 
 The StreamingKit player is designed to be purely focused on gapless playback and data/input management. Playlist management should be provided by your own playback and playlist management classes. The following actions will cause the upcoming queue to be flushed/cleared:
 
-* Calling STKAudioPlayer:play, STKAudioPlayer:setDataSource, STKAudioPlayer:stop
-* Calling STKAudioPlayer:seekToTime (if the STKAudioPlayerOptionFlushQueueOnSeek option is on)
+* Calling `STKAudioPlayer:play`, `STKAudioPlayer:setDataSource`, `STKAudioPlayer:stop`
+* Calling `STKAudioPlayer:seekToTime` (if the `STKAudioPlayerOptionFlushQueueOnSeek` option is on)
 
-Because seekToTime may cause any item in the queue that has already been buffered to rebuffer from the disk or network, the didFinishBuffering event may be raised _multiple_ times for a single item.
+Because `seekToTime` may cause any item in the queue that has already been buffered to rebuffer from the disk or network, the `didFinishBuffering` event may be raised _multiple_ times for a single item.
