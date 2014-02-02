@@ -6,4 +6,4 @@
 
 [[Gapless playback|Gapless Playback]]
 
-[[Migrating from Audjustable|Migrating from Audjustable]]
+[[Migrating from Audjustable|Migrating from Audjustable (or StreamingKit versions   0.5.0)]]
