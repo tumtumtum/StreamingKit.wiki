@@ -1,4 +1,4 @@
-The new StreamingKit (version 0.2.0 and above to be released) is an almost complete rewrite which abandons the AudioQueue API in favour of the Audio Unit API. It comes with the following advantages:
+The new StreamingKit (version 0.2.0 and above) is an almost complete rewrite which abandons the AudioQueue API in favour of the Audio Unit API. It comes with the following advantages:
 
 * 30% less code
 * Far less locking and much simpler/faster threading code
