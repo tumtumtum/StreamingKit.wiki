@@ -11,8 +11,14 @@ Follow the steps below to get background audio working on iOS. Note that backgro
   
 * Initialize your AudioSession somewhere near the beginning of your app. The ExampleApp does this in _AppDelegate::application:didFinishLaunchingWithOptions_.
 
-```
+```objective-c
 NSError* error;
     
 [[AVAudioSession sharedInstance] setCategory:AVAudioSessionCategoryPlayback error:&error];
+```
+
+In order to successfully resume audio when the app is backgrounded, add the following while initializing your app's AudioSession:
+
+```objective-c
+[[UIApplication sharedApplication] beginReceivingRemoteControlEvents];
 ```
