@@ -6,8 +6,6 @@ Follow the steps below to get background audio working on iOS. Note that backgro
   1. Goto the _Capabilities_ tab
   1. Expand the _Background Modes_ pane
   1. Turn _Background Modes_ on and select _Audio and Airplay_
-
-![XCode Background Modes setting](http://www.abstractpath.com/wp-content/uploads/2014/01/XCode-Background-Modes.png)
   
 * Initialize your AudioSession somewhere near the beginning of your app. The ExampleApp does this in _AppDelegate::application:didFinishLaunchingWithOptions_.
 
